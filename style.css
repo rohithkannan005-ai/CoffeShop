@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+        body {
+            font-family: "Nunito Sans", sans-serif;
+        }
+        .hero {
+            background: url('image/home-bg.jpg') center center/cover no-repeat;
+            color: white;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .headline img {
+            width: 250px;
+        }
+        .gallery-img img,
+        .team-box img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+        .contact-icon {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #da9d61;
+        }
+        footer hr {
+            margin: 20px 0;
+        }
+        h2,h3,h4,h5{
+            font-family: "Merienda", cursive;
+        }
+        i{
+            background-color: #da9d61;
+            border-radius: 50%;
+            padding: 15px;
+            color: black;
+        }
+        .contact button{
+            background-color: #da9d61;
+        }
